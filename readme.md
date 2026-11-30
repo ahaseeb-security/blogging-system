@@ -15,7 +15,7 @@ This is a real-world, feature-rich blogging system built to teach practical Djan
 - File uploads (media), static files, and templates  
 - Deployment checklist and steps
 
-This course focuses on **practical features** used in production blogging systems and how to structure code for clarity and maintainability.
+This project focuses on **practical features** used in production blogging systems and how to structure code for clarity and maintainability.
 
 ---
 
